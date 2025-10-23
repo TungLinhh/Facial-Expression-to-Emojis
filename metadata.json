@@ -1,0 +1,7 @@
+{
+  "name": "Facial Expression to Emoji",
+  "description": "A real-time application that uses your device's camera and AI to detect your facial expression and convert it into a corresponding emoji.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
